@@ -1,0 +1,2065 @@
+{
+  "versi": "siklus-10-hari-v1",
+  "paket": [
+    {
+      "id": 100,
+      "hari": 1,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Ayam Bumbu Kuning (Hari 1)",
+      "komponen": [
+        "Nasi Putih",
+        "Ayam Bumbu Kuning",
+        "Telur Rebus",
+        "Sayur Bayam",
+        "Buah Pisang"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "telur",
+        "bayam",
+        "pisang"
+      ],
+      "energi_kkal": 735
+    },
+    {
+      "id": 101,
+      "hari": 1,
+      "kategori_diet": "Lambung",
+      "nama_paket": "Bubur Lunak Sup Ayam Bening (Hari 1)",
+      "komponen": [
+        "Bubur Beras",
+        "Sup Ayam Bening",
+        "Tahu Kukus",
+        "Wortel Labu",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "tahu",
+        "wortel",
+        "labu",
+        "pepaya"
+      ],
+      "energi_kkal": 555
+    },
+    {
+      "id": 102,
+      "hari": 1,
+      "kategori_diet": "R. Garam",
+      "nama_paket": "Nasi Rendah Garam Ikan Kukus (Hari 1)",
+      "komponen": [
+        "Nasi Putih",
+        "Ikan Kukus Jahe",
+        "Tumis Buncis Tawar",
+        "Tempe Bacem Tawar",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "ikan",
+        "buncis",
+        "tempe",
+        "jeruk"
+      ],
+      "energi_kkal": 595
+    },
+    {
+      "id": 103,
+      "hari": 1,
+      "kategori_diet": "R. Serat",
+      "nama_paket": "Bubur Rendah Serat Telur Tim (Hari 1)",
+      "komponen": [
+        "Bubur Saring",
+        "Telur Tim",
+        "Sup Wortel Saring",
+        "Tahu Halus",
+        "Sari Apel"
+      ],
+      "bahan": [
+        "beras",
+        "telur",
+        "wortel",
+        "tahu",
+        "apel"
+      ],
+      "energi_kkal": 525
+    },
+    {
+      "id": 105,
+      "hari": 1,
+      "kategori_diet": "DM",
+      "nama_paket": "Nasi Merah DM Pepes Ikan (Hari 1)",
+      "komponen": [
+        "Nasi Merah",
+        "Pepes Ikan Kembung",
+        "Tumis Kangkung",
+        "Tempe Panggang",
+        "Apel"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "kangkung",
+        "tempe",
+        "apel"
+      ],
+      "energi_kkal": 545
+    },
+    {
+      "id": 106,
+      "hari": 1,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Tim DM + R. Garam Ayam Rebus (Hari 1)",
+      "komponen": [
+        "Nasi Tim Beras Merah",
+        "Ayam Rebus Tawar",
+        "Sayur Sop Rendah Garam",
+        "Tahu Kukus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras merah",
+        "ayam",
+        "wortel",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 535
+    },
+    {
+      "id": 107,
+      "hari": 1,
+      "kategori_diet": "DM + Lambung",
+      "nama_paket": "Bubur DM + Lambung Ikan Tim (Hari 1)",
+      "komponen": [
+        "Bubur Beras Merah",
+        "Ikan Tim Saus Tawar",
+        "Labu Siam Kukus",
+        "Tahu Putih",
+        "Pisang Ambon"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "labu",
+        "tahu",
+        "pisang"
+      ],
+      "energi_kkal": 505
+    },
+    {
+      "id": 108,
+      "hari": 1,
+      "kategori_diet": "Lambung + R. Garam",
+      "nama_paket": "Bubur Lambung + R. Garam Ayam Halus (Hari 1)",
+      "komponen": [
+        "Bubur Halus Tawar",
+        "Ayam Cincang Kukus",
+        "Sup Labu Tanpa Garam",
+        "Tahu Halus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "labu",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 495
+    },
+    {
+      "id": 901,
+      "hari": 1,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Bubur Kacang Hijau Tanpa Gula (Hari 1)",
+      "komponen": [
+        "Bubur Kacang Hijau Tanpa Gula",
+        "Telur Rebus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "kacang hijau",
+        "kacang",
+        "telur",
+        "pepaya"
+      ],
+      "energi_kkal": 470
+    },
+    {
+      "id": 921,
+      "hari": 1,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Udang Balado + Saus Kacang (Hari 1)",
+      "komponen": [
+        "Nasi Putih",
+        "Udang Masak",
+        "Gado-gado Kacang",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "udang",
+        "kacang",
+        "jeruk"
+      ],
+      "energi_kkal": 760
+    },
+    {
+      "id": 109,
+      "hari": 2,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Ayam Bumbu Kuning (Hari 2)",
+      "komponen": [
+        "Nasi Putih",
+        "Ayam Bumbu Kuning",
+        "Telur Rebus",
+        "Sayur Bayam",
+        "Buah Pisang"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "telur",
+        "bayam",
+        "pisang"
+      ],
+      "energi_kkal": 750
+    },
+    {
+      "id": 110,
+      "hari": 2,
+      "kategori_diet": "Lambung",
+      "nama_paket": "Bubur Lunak Sup Ayam Bening (Hari 2)",
+      "komponen": [
+        "Bubur Beras",
+        "Sup Ayam Bening",
+        "Tahu Kukus",
+        "Wortel Labu",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "tahu",
+        "wortel",
+        "labu",
+        "pepaya"
+      ],
+      "energi_kkal": 570
+    },
+    {
+      "id": 111,
+      "hari": 2,
+      "kategori_diet": "R. Garam",
+      "nama_paket": "Nasi Rendah Garam Ikan Kukus (Hari 2)",
+      "komponen": [
+        "Nasi Putih",
+        "Ikan Kukus Jahe",
+        "Tumis Buncis Tawar",
+        "Tempe Bacem Tawar",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "ikan",
+        "buncis",
+        "tempe",
+        "jeruk"
+      ],
+      "energi_kkal": 610
+    },
+    {
+      "id": 112,
+      "hari": 2,
+      "kategori_diet": "R. Serat",
+      "nama_paket": "Bubur Rendah Serat Telur Tim (Hari 2)",
+      "komponen": [
+        "Bubur Saring",
+        "Telur Tim",
+        "Sup Wortel Saring",
+        "Tahu Halus",
+        "Sari Apel"
+      ],
+      "bahan": [
+        "beras",
+        "telur",
+        "wortel",
+        "tahu",
+        "apel"
+      ],
+      "energi_kkal": 540
+    },
+    {
+      "id": 113,
+      "hari": 2,
+      "kategori_diet": "DM",
+      "nama_paket": "Nasi Merah DM Pepes Ikan (Hari 2)",
+      "komponen": [
+        "Nasi Merah",
+        "Pepes Ikan Kembung",
+        "Tumis Kangkung",
+        "Tempe Panggang",
+        "Apel"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "kangkung",
+        "tempe",
+        "apel"
+      ],
+      "energi_kkal": 560
+    },
+    {
+      "id": 114,
+      "hari": 2,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Tim DM + R. Garam Ayam Rebus (Hari 2)",
+      "komponen": [
+        "Nasi Tim Beras Merah",
+        "Ayam Rebus Tawar",
+        "Sayur Sop Rendah Garam",
+        "Tahu Kukus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras merah",
+        "ayam",
+        "wortel",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 550
+    },
+    {
+      "id": 115,
+      "hari": 2,
+      "kategori_diet": "DM + Lambung",
+      "nama_paket": "Bubur DM + Lambung Ikan Tim (Hari 2)",
+      "komponen": [
+        "Bubur Beras Merah",
+        "Ikan Tim Saus Tawar",
+        "Labu Siam Kukus",
+        "Tahu Putih",
+        "Pisang Ambon"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "labu",
+        "tahu",
+        "pisang"
+      ],
+      "energi_kkal": 520
+    },
+    {
+      "id": 116,
+      "hari": 2,
+      "kategori_diet": "Lambung + R. Garam",
+      "nama_paket": "Bubur Lambung + R. Garam Ayam Halus (Hari 2)",
+      "komponen": [
+        "Bubur Halus Tawar",
+        "Ayam Cincang Kukus",
+        "Sup Labu Tanpa Garam",
+        "Tahu Halus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "labu",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 510
+    },
+    {
+      "id": 902,
+      "hari": 2,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Bubur Kacang Hijau Tanpa Gula (Hari 2)",
+      "komponen": [
+        "Bubur Kacang Hijau Tanpa Gula",
+        "Telur Rebus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "kacang hijau",
+        "kacang",
+        "telur",
+        "pepaya"
+      ],
+      "energi_kkal": 470
+    },
+    {
+      "id": 922,
+      "hari": 2,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Udang Balado + Saus Kacang (Hari 2)",
+      "komponen": [
+        "Nasi Putih",
+        "Udang Masak",
+        "Gado-gado Kacang",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "udang",
+        "kacang",
+        "jeruk"
+      ],
+      "energi_kkal": 760
+    },
+    {
+      "id": 117,
+      "hari": 3,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Ayam Bumbu Kuning (Hari 3)",
+      "komponen": [
+        "Nasi Putih",
+        "Ayam Bumbu Kuning",
+        "Telur Rebus",
+        "Sayur Bayam",
+        "Buah Pisang"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "telur",
+        "bayam",
+        "pisang"
+      ],
+      "energi_kkal": 720
+    },
+    {
+      "id": 118,
+      "hari": 3,
+      "kategori_diet": "Lambung",
+      "nama_paket": "Bubur Lunak Sup Ayam Bening (Hari 3)",
+      "komponen": [
+        "Bubur Beras",
+        "Sup Ayam Bening",
+        "Tahu Kukus",
+        "Wortel Labu",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "tahu",
+        "wortel",
+        "labu",
+        "pepaya"
+      ],
+      "energi_kkal": 540
+    },
+    {
+      "id": 119,
+      "hari": 3,
+      "kategori_diet": "R. Garam",
+      "nama_paket": "Nasi Rendah Garam Ikan Kukus (Hari 3)",
+      "komponen": [
+        "Nasi Putih",
+        "Ikan Kukus Jahe",
+        "Tumis Buncis Tawar",
+        "Tempe Bacem Tawar",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "ikan",
+        "buncis",
+        "tempe",
+        "jeruk"
+      ],
+      "energi_kkal": 580
+    },
+    {
+      "id": 120,
+      "hari": 3,
+      "kategori_diet": "R. Serat",
+      "nama_paket": "Bubur Rendah Serat Telur Tim (Hari 3)",
+      "komponen": [
+        "Bubur Saring",
+        "Telur Tim",
+        "Sup Wortel Saring",
+        "Tahu Halus",
+        "Sari Apel"
+      ],
+      "bahan": [
+        "beras",
+        "telur",
+        "wortel",
+        "tahu",
+        "apel"
+      ],
+      "energi_kkal": 510
+    },
+    {
+      "id": 121,
+      "hari": 3,
+      "kategori_diet": "DM",
+      "nama_paket": "Nasi Merah DM Pepes Ikan (Hari 3)",
+      "komponen": [
+        "Nasi Merah",
+        "Pepes Ikan Kembung",
+        "Tumis Kangkung",
+        "Tempe Panggang",
+        "Apel"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "kangkung",
+        "tempe",
+        "apel"
+      ],
+      "energi_kkal": 530
+    },
+    {
+      "id": 122,
+      "hari": 3,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Tim DM + R. Garam Ayam Rebus (Hari 3)",
+      "komponen": [
+        "Nasi Tim Beras Merah",
+        "Ayam Rebus Tawar",
+        "Sayur Sop Rendah Garam",
+        "Tahu Kukus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras merah",
+        "ayam",
+        "wortel",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 520
+    },
+    {
+      "id": 123,
+      "hari": 3,
+      "kategori_diet": "DM + Lambung",
+      "nama_paket": "Bubur DM + Lambung Ikan Tim (Hari 3)",
+      "komponen": [
+        "Bubur Beras Merah",
+        "Ikan Tim Saus Tawar",
+        "Labu Siam Kukus",
+        "Tahu Putih",
+        "Pisang Ambon"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "labu",
+        "tahu",
+        "pisang"
+      ],
+      "energi_kkal": 490
+    },
+    {
+      "id": 124,
+      "hari": 3,
+      "kategori_diet": "Lambung + R. Garam",
+      "nama_paket": "Bubur Lambung + R. Garam Ayam Halus (Hari 3)",
+      "komponen": [
+        "Bubur Halus Tawar",
+        "Ayam Cincang Kukus",
+        "Sup Labu Tanpa Garam",
+        "Tahu Halus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "labu",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 480
+    },
+    {
+      "id": 903,
+      "hari": 3,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Bubur Kacang Hijau Tanpa Gula (Hari 3)",
+      "komponen": [
+        "Bubur Kacang Hijau Tanpa Gula",
+        "Telur Rebus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "kacang hijau",
+        "kacang",
+        "telur",
+        "pepaya"
+      ],
+      "energi_kkal": 470
+    },
+    {
+      "id": 923,
+      "hari": 3,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Udang Balado + Saus Kacang (Hari 3)",
+      "komponen": [
+        "Nasi Putih",
+        "Udang Masak",
+        "Gado-gado Kacang",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "udang",
+        "kacang",
+        "jeruk"
+      ],
+      "energi_kkal": 760
+    },
+    {
+      "id": 125,
+      "hari": 4,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Ayam Bumbu Kuning (Hari 4)",
+      "komponen": [
+        "Nasi Putih",
+        "Ayam Bumbu Kuning",
+        "Telur Rebus",
+        "Sayur Bayam",
+        "Buah Pisang"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "telur",
+        "bayam",
+        "pisang"
+      ],
+      "energi_kkal": 735
+    },
+    {
+      "id": 126,
+      "hari": 4,
+      "kategori_diet": "Lambung",
+      "nama_paket": "Bubur Lunak Sup Ayam Bening (Hari 4)",
+      "komponen": [
+        "Bubur Beras",
+        "Sup Ayam Bening",
+        "Tahu Kukus",
+        "Wortel Labu",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "tahu",
+        "wortel",
+        "labu",
+        "pepaya"
+      ],
+      "energi_kkal": 555
+    },
+    {
+      "id": 127,
+      "hari": 4,
+      "kategori_diet": "R. Garam",
+      "nama_paket": "Nasi Rendah Garam Ikan Kukus (Hari 4)",
+      "komponen": [
+        "Nasi Putih",
+        "Ikan Kukus Jahe",
+        "Tumis Buncis Tawar",
+        "Tempe Bacem Tawar",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "ikan",
+        "buncis",
+        "tempe",
+        "jeruk"
+      ],
+      "energi_kkal": 595
+    },
+    {
+      "id": 128,
+      "hari": 4,
+      "kategori_diet": "R. Serat",
+      "nama_paket": "Bubur Rendah Serat Telur Tim (Hari 4)",
+      "komponen": [
+        "Bubur Saring",
+        "Telur Tim",
+        "Sup Wortel Saring",
+        "Tahu Halus",
+        "Sari Apel"
+      ],
+      "bahan": [
+        "beras",
+        "telur",
+        "wortel",
+        "tahu",
+        "apel"
+      ],
+      "energi_kkal": 525
+    },
+    {
+      "id": 129,
+      "hari": 4,
+      "kategori_diet": "DM",
+      "nama_paket": "Nasi Merah DM Pepes Ikan (Hari 4)",
+      "komponen": [
+        "Nasi Merah",
+        "Pepes Ikan Kembung",
+        "Tumis Kangkung",
+        "Tempe Panggang",
+        "Apel"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "kangkung",
+        "tempe",
+        "apel"
+      ],
+      "energi_kkal": 545
+    },
+    {
+      "id": 104,
+      "hari": 4,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Tim DM + R. Garam Ayam Rebus (Hari 4)",
+      "komponen": [
+        "Nasi Tim Beras Merah",
+        "Ayam Rebus Tawar",
+        "Sayur Sop Rendah Garam",
+        "Tahu Kukus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras merah",
+        "ayam",
+        "wortel",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 535
+    },
+    {
+      "id": 131,
+      "hari": 4,
+      "kategori_diet": "DM + Lambung",
+      "nama_paket": "Bubur DM + Lambung Ikan Tim (Hari 4)",
+      "komponen": [
+        "Bubur Beras Merah",
+        "Ikan Tim Saus Tawar",
+        "Labu Siam Kukus",
+        "Tahu Putih",
+        "Pisang Ambon"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "labu",
+        "tahu",
+        "pisang"
+      ],
+      "energi_kkal": 505
+    },
+    {
+      "id": 132,
+      "hari": 4,
+      "kategori_diet": "Lambung + R. Garam",
+      "nama_paket": "Bubur Lambung + R. Garam Ayam Halus (Hari 4)",
+      "komponen": [
+        "Bubur Halus Tawar",
+        "Ayam Cincang Kukus",
+        "Sup Labu Tanpa Garam",
+        "Tahu Halus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "labu",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 495
+    },
+    {
+      "id": 904,
+      "hari": 4,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Bubur Kacang Hijau Tanpa Gula (Hari 4)",
+      "komponen": [
+        "Bubur Kacang Hijau Tanpa Gula",
+        "Telur Rebus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "kacang hijau",
+        "kacang",
+        "telur",
+        "pepaya"
+      ],
+      "energi_kkal": 470
+    },
+    {
+      "id": 924,
+      "hari": 4,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Udang Balado + Saus Kacang (Hari 4)",
+      "komponen": [
+        "Nasi Putih",
+        "Udang Masak",
+        "Gado-gado Kacang",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "udang",
+        "kacang",
+        "jeruk"
+      ],
+      "energi_kkal": 760
+    },
+    {
+      "id": 133,
+      "hari": 5,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Ayam Bumbu Kuning (Hari 5)",
+      "komponen": [
+        "Nasi Putih",
+        "Ayam Bumbu Kuning",
+        "Telur Rebus",
+        "Sayur Bayam",
+        "Buah Pisang"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "telur",
+        "bayam",
+        "pisang"
+      ],
+      "energi_kkal": 750
+    },
+    {
+      "id": 134,
+      "hari": 5,
+      "kategori_diet": "Lambung",
+      "nama_paket": "Bubur Lunak Sup Ayam Bening (Hari 5)",
+      "komponen": [
+        "Bubur Beras",
+        "Sup Ayam Bening",
+        "Tahu Kukus",
+        "Wortel Labu",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "tahu",
+        "wortel",
+        "labu",
+        "pepaya"
+      ],
+      "energi_kkal": 570
+    },
+    {
+      "id": 135,
+      "hari": 5,
+      "kategori_diet": "R. Garam",
+      "nama_paket": "Nasi Rendah Garam Ikan Kukus (Hari 5)",
+      "komponen": [
+        "Nasi Putih",
+        "Ikan Kukus Jahe",
+        "Tumis Buncis Tawar",
+        "Tempe Bacem Tawar",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "ikan",
+        "buncis",
+        "tempe",
+        "jeruk"
+      ],
+      "energi_kkal": 610
+    },
+    {
+      "id": 136,
+      "hari": 5,
+      "kategori_diet": "R. Serat",
+      "nama_paket": "Bubur Rendah Serat Telur Tim (Hari 5)",
+      "komponen": [
+        "Bubur Saring",
+        "Telur Tim",
+        "Sup Wortel Saring",
+        "Tahu Halus",
+        "Sari Apel"
+      ],
+      "bahan": [
+        "beras",
+        "telur",
+        "wortel",
+        "tahu",
+        "apel"
+      ],
+      "energi_kkal": 540
+    },
+    {
+      "id": 137,
+      "hari": 5,
+      "kategori_diet": "DM",
+      "nama_paket": "Nasi Merah DM Pepes Ikan (Hari 5)",
+      "komponen": [
+        "Nasi Merah",
+        "Pepes Ikan Kembung",
+        "Tumis Kangkung",
+        "Tempe Panggang",
+        "Apel"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "kangkung",
+        "tempe",
+        "apel"
+      ],
+      "energi_kkal": 560
+    },
+    {
+      "id": 138,
+      "hari": 5,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Tim DM + R. Garam Ayam Rebus (Hari 5)",
+      "komponen": [
+        "Nasi Tim Beras Merah",
+        "Ayam Rebus Tawar",
+        "Sayur Sop Rendah Garam",
+        "Tahu Kukus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras merah",
+        "ayam",
+        "wortel",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 550
+    },
+    {
+      "id": 139,
+      "hari": 5,
+      "kategori_diet": "DM + Lambung",
+      "nama_paket": "Bubur DM + Lambung Ikan Tim (Hari 5)",
+      "komponen": [
+        "Bubur Beras Merah",
+        "Ikan Tim Saus Tawar",
+        "Labu Siam Kukus",
+        "Tahu Putih",
+        "Pisang Ambon"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "labu",
+        "tahu",
+        "pisang"
+      ],
+      "energi_kkal": 520
+    },
+    {
+      "id": 140,
+      "hari": 5,
+      "kategori_diet": "Lambung + R. Garam",
+      "nama_paket": "Bubur Lambung + R. Garam Ayam Halus (Hari 5)",
+      "komponen": [
+        "Bubur Halus Tawar",
+        "Ayam Cincang Kukus",
+        "Sup Labu Tanpa Garam",
+        "Tahu Halus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "labu",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 510
+    },
+    {
+      "id": 905,
+      "hari": 5,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Bubur Kacang Hijau Tanpa Gula (Hari 5)",
+      "komponen": [
+        "Bubur Kacang Hijau Tanpa Gula",
+        "Telur Rebus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "kacang hijau",
+        "kacang",
+        "telur",
+        "pepaya"
+      ],
+      "energi_kkal": 470
+    },
+    {
+      "id": 925,
+      "hari": 5,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Udang Balado + Saus Kacang (Hari 5)",
+      "komponen": [
+        "Nasi Putih",
+        "Udang Masak",
+        "Gado-gado Kacang",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "udang",
+        "kacang",
+        "jeruk"
+      ],
+      "energi_kkal": 760
+    },
+    {
+      "id": 141,
+      "hari": 6,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Ayam Bumbu Kuning (Hari 6)",
+      "komponen": [
+        "Nasi Putih",
+        "Ayam Bumbu Kuning",
+        "Telur Rebus",
+        "Sayur Bayam",
+        "Buah Pisang"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "telur",
+        "bayam",
+        "pisang"
+      ],
+      "energi_kkal": 720
+    },
+    {
+      "id": 142,
+      "hari": 6,
+      "kategori_diet": "Lambung",
+      "nama_paket": "Bubur Lunak Sup Ayam Bening (Hari 6)",
+      "komponen": [
+        "Bubur Beras",
+        "Sup Ayam Bening",
+        "Tahu Kukus",
+        "Wortel Labu",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "tahu",
+        "wortel",
+        "labu",
+        "pepaya"
+      ],
+      "energi_kkal": 540
+    },
+    {
+      "id": 143,
+      "hari": 6,
+      "kategori_diet": "R. Garam",
+      "nama_paket": "Nasi Rendah Garam Ikan Kukus (Hari 6)",
+      "komponen": [
+        "Nasi Putih",
+        "Ikan Kukus Jahe",
+        "Tumis Buncis Tawar",
+        "Tempe Bacem Tawar",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "ikan",
+        "buncis",
+        "tempe",
+        "jeruk"
+      ],
+      "energi_kkal": 580
+    },
+    {
+      "id": 144,
+      "hari": 6,
+      "kategori_diet": "R. Serat",
+      "nama_paket": "Bubur Rendah Serat Telur Tim (Hari 6)",
+      "komponen": [
+        "Bubur Saring",
+        "Telur Tim",
+        "Sup Wortel Saring",
+        "Tahu Halus",
+        "Sari Apel"
+      ],
+      "bahan": [
+        "beras",
+        "telur",
+        "wortel",
+        "tahu",
+        "apel"
+      ],
+      "energi_kkal": 510
+    },
+    {
+      "id": 145,
+      "hari": 6,
+      "kategori_diet": "DM",
+      "nama_paket": "Nasi Merah DM Pepes Ikan (Hari 6)",
+      "komponen": [
+        "Nasi Merah",
+        "Pepes Ikan Kembung",
+        "Tumis Kangkung",
+        "Tempe Panggang",
+        "Apel"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "kangkung",
+        "tempe",
+        "apel"
+      ],
+      "energi_kkal": 530
+    },
+    {
+      "id": 146,
+      "hari": 6,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Tim DM + R. Garam Ayam Rebus (Hari 6)",
+      "komponen": [
+        "Nasi Tim Beras Merah",
+        "Ayam Rebus Tawar",
+        "Sayur Sop Rendah Garam",
+        "Tahu Kukus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras merah",
+        "ayam",
+        "wortel",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 520
+    },
+    {
+      "id": 147,
+      "hari": 6,
+      "kategori_diet": "DM + Lambung",
+      "nama_paket": "Bubur DM + Lambung Ikan Tim (Hari 6)",
+      "komponen": [
+        "Bubur Beras Merah",
+        "Ikan Tim Saus Tawar",
+        "Labu Siam Kukus",
+        "Tahu Putih",
+        "Pisang Ambon"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "labu",
+        "tahu",
+        "pisang"
+      ],
+      "energi_kkal": 490
+    },
+    {
+      "id": 148,
+      "hari": 6,
+      "kategori_diet": "Lambung + R. Garam",
+      "nama_paket": "Bubur Lambung + R. Garam Ayam Halus (Hari 6)",
+      "komponen": [
+        "Bubur Halus Tawar",
+        "Ayam Cincang Kukus",
+        "Sup Labu Tanpa Garam",
+        "Tahu Halus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "labu",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 480
+    },
+    {
+      "id": 906,
+      "hari": 6,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Bubur Kacang Hijau Tanpa Gula (Hari 6)",
+      "komponen": [
+        "Bubur Kacang Hijau Tanpa Gula",
+        "Telur Rebus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "kacang hijau",
+        "kacang",
+        "telur",
+        "pepaya"
+      ],
+      "energi_kkal": 470
+    },
+    {
+      "id": 926,
+      "hari": 6,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Udang Balado + Saus Kacang (Hari 6)",
+      "komponen": [
+        "Nasi Putih",
+        "Udang Masak",
+        "Gado-gado Kacang",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "udang",
+        "kacang",
+        "jeruk"
+      ],
+      "energi_kkal": 760
+    },
+    {
+      "id": 149,
+      "hari": 7,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Ayam Bumbu Kuning (Hari 7)",
+      "komponen": [
+        "Nasi Putih",
+        "Ayam Bumbu Kuning",
+        "Telur Rebus",
+        "Sayur Bayam",
+        "Buah Pisang"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "telur",
+        "bayam",
+        "pisang"
+      ],
+      "energi_kkal": 735
+    },
+    {
+      "id": 150,
+      "hari": 7,
+      "kategori_diet": "Lambung",
+      "nama_paket": "Bubur Lunak Sup Ayam Bening (Hari 7)",
+      "komponen": [
+        "Bubur Beras",
+        "Sup Ayam Bening",
+        "Tahu Kukus",
+        "Wortel Labu",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "tahu",
+        "wortel",
+        "labu",
+        "pepaya"
+      ],
+      "energi_kkal": 555
+    },
+    {
+      "id": 151,
+      "hari": 7,
+      "kategori_diet": "R. Garam",
+      "nama_paket": "Nasi Rendah Garam Ikan Kukus (Hari 7)",
+      "komponen": [
+        "Nasi Putih",
+        "Ikan Kukus Jahe",
+        "Tumis Buncis Tawar",
+        "Tempe Bacem Tawar",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "ikan",
+        "buncis",
+        "tempe",
+        "jeruk"
+      ],
+      "energi_kkal": 595
+    },
+    {
+      "id": 152,
+      "hari": 7,
+      "kategori_diet": "R. Serat",
+      "nama_paket": "Bubur Rendah Serat Telur Tim (Hari 7)",
+      "komponen": [
+        "Bubur Saring",
+        "Telur Tim",
+        "Sup Wortel Saring",
+        "Tahu Halus",
+        "Sari Apel"
+      ],
+      "bahan": [
+        "beras",
+        "telur",
+        "wortel",
+        "tahu",
+        "apel"
+      ],
+      "energi_kkal": 525
+    },
+    {
+      "id": 153,
+      "hari": 7,
+      "kategori_diet": "DM",
+      "nama_paket": "Nasi Merah DM Pepes Ikan (Hari 7)",
+      "komponen": [
+        "Nasi Merah",
+        "Pepes Ikan Kembung",
+        "Tumis Kangkung",
+        "Tempe Panggang",
+        "Apel"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "kangkung",
+        "tempe",
+        "apel"
+      ],
+      "energi_kkal": 545
+    },
+    {
+      "id": 154,
+      "hari": 7,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Tim DM + R. Garam Ayam Rebus (Hari 7)",
+      "komponen": [
+        "Nasi Tim Beras Merah",
+        "Ayam Rebus Tawar",
+        "Sayur Sop Rendah Garam",
+        "Tahu Kukus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras merah",
+        "ayam",
+        "wortel",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 535
+    },
+    {
+      "id": 155,
+      "hari": 7,
+      "kategori_diet": "DM + Lambung",
+      "nama_paket": "Bubur DM + Lambung Ikan Tim (Hari 7)",
+      "komponen": [
+        "Bubur Beras Merah",
+        "Ikan Tim Saus Tawar",
+        "Labu Siam Kukus",
+        "Tahu Putih",
+        "Pisang Ambon"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "labu",
+        "tahu",
+        "pisang"
+      ],
+      "energi_kkal": 505
+    },
+    {
+      "id": 156,
+      "hari": 7,
+      "kategori_diet": "Lambung + R. Garam",
+      "nama_paket": "Bubur Lambung + R. Garam Ayam Halus (Hari 7)",
+      "komponen": [
+        "Bubur Halus Tawar",
+        "Ayam Cincang Kukus",
+        "Sup Labu Tanpa Garam",
+        "Tahu Halus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "labu",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 495
+    },
+    {
+      "id": 907,
+      "hari": 7,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Bubur Kacang Hijau Tanpa Gula (Hari 7)",
+      "komponen": [
+        "Bubur Kacang Hijau Tanpa Gula",
+        "Telur Rebus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "kacang hijau",
+        "kacang",
+        "telur",
+        "pepaya"
+      ],
+      "energi_kkal": 470
+    },
+    {
+      "id": 927,
+      "hari": 7,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Udang Balado + Saus Kacang (Hari 7)",
+      "komponen": [
+        "Nasi Putih",
+        "Udang Masak",
+        "Gado-gado Kacang",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "udang",
+        "kacang",
+        "jeruk"
+      ],
+      "energi_kkal": 760
+    },
+    {
+      "id": 157,
+      "hari": 8,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Ayam Bumbu Kuning (Hari 8)",
+      "komponen": [
+        "Nasi Putih",
+        "Ayam Bumbu Kuning",
+        "Telur Rebus",
+        "Sayur Bayam",
+        "Buah Pisang"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "telur",
+        "bayam",
+        "pisang"
+      ],
+      "energi_kkal": 750
+    },
+    {
+      "id": 158,
+      "hari": 8,
+      "kategori_diet": "Lambung",
+      "nama_paket": "Bubur Lunak Sup Ayam Bening (Hari 8)",
+      "komponen": [
+        "Bubur Beras",
+        "Sup Ayam Bening",
+        "Tahu Kukus",
+        "Wortel Labu",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "tahu",
+        "wortel",
+        "labu",
+        "pepaya"
+      ],
+      "energi_kkal": 570
+    },
+    {
+      "id": 159,
+      "hari": 8,
+      "kategori_diet": "R. Garam",
+      "nama_paket": "Nasi Rendah Garam Ikan Kukus (Hari 8)",
+      "komponen": [
+        "Nasi Putih",
+        "Ikan Kukus Jahe",
+        "Tumis Buncis Tawar",
+        "Tempe Bacem Tawar",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "ikan",
+        "buncis",
+        "tempe",
+        "jeruk"
+      ],
+      "energi_kkal": 610
+    },
+    {
+      "id": 160,
+      "hari": 8,
+      "kategori_diet": "R. Serat",
+      "nama_paket": "Bubur Rendah Serat Telur Tim (Hari 8)",
+      "komponen": [
+        "Bubur Saring",
+        "Telur Tim",
+        "Sup Wortel Saring",
+        "Tahu Halus",
+        "Sari Apel"
+      ],
+      "bahan": [
+        "beras",
+        "telur",
+        "wortel",
+        "tahu",
+        "apel"
+      ],
+      "energi_kkal": 540
+    },
+    {
+      "id": 161,
+      "hari": 8,
+      "kategori_diet": "DM",
+      "nama_paket": "Nasi Merah DM Pepes Ikan (Hari 8)",
+      "komponen": [
+        "Nasi Merah",
+        "Pepes Ikan Kembung",
+        "Tumis Kangkung",
+        "Tempe Panggang",
+        "Apel"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "kangkung",
+        "tempe",
+        "apel"
+      ],
+      "energi_kkal": 560
+    },
+    {
+      "id": 162,
+      "hari": 8,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Tim DM + R. Garam Ayam Rebus (Hari 8)",
+      "komponen": [
+        "Nasi Tim Beras Merah",
+        "Ayam Rebus Tawar",
+        "Sayur Sop Rendah Garam",
+        "Tahu Kukus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras merah",
+        "ayam",
+        "wortel",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 550
+    },
+    {
+      "id": 163,
+      "hari": 8,
+      "kategori_diet": "DM + Lambung",
+      "nama_paket": "Bubur DM + Lambung Ikan Tim (Hari 8)",
+      "komponen": [
+        "Bubur Beras Merah",
+        "Ikan Tim Saus Tawar",
+        "Labu Siam Kukus",
+        "Tahu Putih",
+        "Pisang Ambon"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "labu",
+        "tahu",
+        "pisang"
+      ],
+      "energi_kkal": 520
+    },
+    {
+      "id": 164,
+      "hari": 8,
+      "kategori_diet": "Lambung + R. Garam",
+      "nama_paket": "Bubur Lambung + R. Garam Ayam Halus (Hari 8)",
+      "komponen": [
+        "Bubur Halus Tawar",
+        "Ayam Cincang Kukus",
+        "Sup Labu Tanpa Garam",
+        "Tahu Halus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "labu",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 510
+    },
+    {
+      "id": 908,
+      "hari": 8,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Bubur Kacang Hijau Tanpa Gula (Hari 8)",
+      "komponen": [
+        "Bubur Kacang Hijau Tanpa Gula",
+        "Telur Rebus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "kacang hijau",
+        "kacang",
+        "telur",
+        "pepaya"
+      ],
+      "energi_kkal": 470
+    },
+    {
+      "id": 928,
+      "hari": 8,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Udang Balado + Saus Kacang (Hari 8)",
+      "komponen": [
+        "Nasi Putih",
+        "Udang Masak",
+        "Gado-gado Kacang",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "udang",
+        "kacang",
+        "jeruk"
+      ],
+      "energi_kkal": 760
+    },
+    {
+      "id": 165,
+      "hari": 9,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Ayam Bumbu Kuning (Hari 9)",
+      "komponen": [
+        "Nasi Putih",
+        "Ayam Bumbu Kuning",
+        "Telur Rebus",
+        "Sayur Bayam",
+        "Buah Pisang"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "telur",
+        "bayam",
+        "pisang"
+      ],
+      "energi_kkal": 720
+    },
+    {
+      "id": 166,
+      "hari": 9,
+      "kategori_diet": "Lambung",
+      "nama_paket": "Bubur Lunak Sup Ayam Bening (Hari 9)",
+      "komponen": [
+        "Bubur Beras",
+        "Sup Ayam Bening",
+        "Tahu Kukus",
+        "Wortel Labu",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "tahu",
+        "wortel",
+        "labu",
+        "pepaya"
+      ],
+      "energi_kkal": 540
+    },
+    {
+      "id": 167,
+      "hari": 9,
+      "kategori_diet": "R. Garam",
+      "nama_paket": "Nasi Rendah Garam Ikan Kukus (Hari 9)",
+      "komponen": [
+        "Nasi Putih",
+        "Ikan Kukus Jahe",
+        "Tumis Buncis Tawar",
+        "Tempe Bacem Tawar",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "ikan",
+        "buncis",
+        "tempe",
+        "jeruk"
+      ],
+      "energi_kkal": 580
+    },
+    {
+      "id": 168,
+      "hari": 9,
+      "kategori_diet": "R. Serat",
+      "nama_paket": "Bubur Rendah Serat Telur Tim (Hari 9)",
+      "komponen": [
+        "Bubur Saring",
+        "Telur Tim",
+        "Sup Wortel Saring",
+        "Tahu Halus",
+        "Sari Apel"
+      ],
+      "bahan": [
+        "beras",
+        "telur",
+        "wortel",
+        "tahu",
+        "apel"
+      ],
+      "energi_kkal": 510
+    },
+    {
+      "id": 169,
+      "hari": 9,
+      "kategori_diet": "DM",
+      "nama_paket": "Nasi Merah DM Pepes Ikan (Hari 9)",
+      "komponen": [
+        "Nasi Merah",
+        "Pepes Ikan Kembung",
+        "Tumis Kangkung",
+        "Tempe Panggang",
+        "Apel"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "kangkung",
+        "tempe",
+        "apel"
+      ],
+      "energi_kkal": 530
+    },
+    {
+      "id": 170,
+      "hari": 9,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Tim DM + R. Garam Ayam Rebus (Hari 9)",
+      "komponen": [
+        "Nasi Tim Beras Merah",
+        "Ayam Rebus Tawar",
+        "Sayur Sop Rendah Garam",
+        "Tahu Kukus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras merah",
+        "ayam",
+        "wortel",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 520
+    },
+    {
+      "id": 171,
+      "hari": 9,
+      "kategori_diet": "DM + Lambung",
+      "nama_paket": "Bubur DM + Lambung Ikan Tim (Hari 9)",
+      "komponen": [
+        "Bubur Beras Merah",
+        "Ikan Tim Saus Tawar",
+        "Labu Siam Kukus",
+        "Tahu Putih",
+        "Pisang Ambon"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "labu",
+        "tahu",
+        "pisang"
+      ],
+      "energi_kkal": 490
+    },
+    {
+      "id": 172,
+      "hari": 9,
+      "kategori_diet": "Lambung + R. Garam",
+      "nama_paket": "Bubur Lambung + R. Garam Ayam Halus (Hari 9)",
+      "komponen": [
+        "Bubur Halus Tawar",
+        "Ayam Cincang Kukus",
+        "Sup Labu Tanpa Garam",
+        "Tahu Halus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "labu",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 480
+    },
+    {
+      "id": 909,
+      "hari": 9,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Bubur Kacang Hijau Tanpa Gula (Hari 9)",
+      "komponen": [
+        "Bubur Kacang Hijau Tanpa Gula",
+        "Telur Rebus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "kacang hijau",
+        "kacang",
+        "telur",
+        "pepaya"
+      ],
+      "energi_kkal": 470
+    },
+    {
+      "id": 929,
+      "hari": 9,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Udang Balado + Saus Kacang (Hari 9)",
+      "komponen": [
+        "Nasi Putih",
+        "Udang Masak",
+        "Gado-gado Kacang",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "udang",
+        "kacang",
+        "jeruk"
+      ],
+      "energi_kkal": 760
+    },
+    {
+      "id": 173,
+      "hari": 10,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Ayam Bumbu Kuning (Hari 10)",
+      "komponen": [
+        "Nasi Putih",
+        "Ayam Bumbu Kuning",
+        "Telur Rebus",
+        "Sayur Bayam",
+        "Buah Pisang"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "telur",
+        "bayam",
+        "pisang"
+      ],
+      "energi_kkal": 735
+    },
+    {
+      "id": 174,
+      "hari": 10,
+      "kategori_diet": "Lambung",
+      "nama_paket": "Bubur Lunak Sup Ayam Bening (Hari 10)",
+      "komponen": [
+        "Bubur Beras",
+        "Sup Ayam Bening",
+        "Tahu Kukus",
+        "Wortel Labu",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "tahu",
+        "wortel",
+        "labu",
+        "pepaya"
+      ],
+      "energi_kkal": 555
+    },
+    {
+      "id": 175,
+      "hari": 10,
+      "kategori_diet": "R. Garam",
+      "nama_paket": "Nasi Rendah Garam Ikan Kukus (Hari 10)",
+      "komponen": [
+        "Nasi Putih",
+        "Ikan Kukus Jahe",
+        "Tumis Buncis Tawar",
+        "Tempe Bacem Tawar",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "ikan",
+        "buncis",
+        "tempe",
+        "jeruk"
+      ],
+      "energi_kkal": 595
+    },
+    {
+      "id": 176,
+      "hari": 10,
+      "kategori_diet": "R. Serat",
+      "nama_paket": "Bubur Rendah Serat Telur Tim (Hari 10)",
+      "komponen": [
+        "Bubur Saring",
+        "Telur Tim",
+        "Sup Wortel Saring",
+        "Tahu Halus",
+        "Sari Apel"
+      ],
+      "bahan": [
+        "beras",
+        "telur",
+        "wortel",
+        "tahu",
+        "apel"
+      ],
+      "energi_kkal": 525
+    },
+    {
+      "id": 177,
+      "hari": 10,
+      "kategori_diet": "DM",
+      "nama_paket": "Nasi Merah DM Pepes Ikan (Hari 10)",
+      "komponen": [
+        "Nasi Merah",
+        "Pepes Ikan Kembung",
+        "Tumis Kangkung",
+        "Tempe Panggang",
+        "Apel"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "kangkung",
+        "tempe",
+        "apel"
+      ],
+      "energi_kkal": 545
+    },
+    {
+      "id": 178,
+      "hari": 10,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Tim DM + R. Garam Ayam Rebus (Hari 10)",
+      "komponen": [
+        "Nasi Tim Beras Merah",
+        "Ayam Rebus Tawar",
+        "Sayur Sop Rendah Garam",
+        "Tahu Kukus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras merah",
+        "ayam",
+        "wortel",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 535
+    },
+    {
+      "id": 179,
+      "hari": 10,
+      "kategori_diet": "DM + Lambung",
+      "nama_paket": "Bubur DM + Lambung Ikan Tim (Hari 10)",
+      "komponen": [
+        "Bubur Beras Merah",
+        "Ikan Tim Saus Tawar",
+        "Labu Siam Kukus",
+        "Tahu Putih",
+        "Pisang Ambon"
+      ],
+      "bahan": [
+        "beras merah",
+        "ikan",
+        "labu",
+        "tahu",
+        "pisang"
+      ],
+      "energi_kkal": 505
+    },
+    {
+      "id": 180,
+      "hari": 10,
+      "kategori_diet": "Lambung + R. Garam",
+      "nama_paket": "Bubur Lambung + R. Garam Ayam Halus (Hari 10)",
+      "komponen": [
+        "Bubur Halus Tawar",
+        "Ayam Cincang Kukus",
+        "Sup Labu Tanpa Garam",
+        "Tahu Halus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "beras",
+        "ayam",
+        "labu",
+        "tahu",
+        "pepaya"
+      ],
+      "energi_kkal": 495
+    },
+    {
+      "id": 910,
+      "hari": 10,
+      "kategori_diet": "DM + R. Garam",
+      "nama_paket": "Bubur Kacang Hijau Tanpa Gula (Hari 10)",
+      "komponen": [
+        "Bubur Kacang Hijau Tanpa Gula",
+        "Telur Rebus",
+        "Pepaya"
+      ],
+      "bahan": [
+        "kacang hijau",
+        "kacang",
+        "telur",
+        "pepaya"
+      ],
+      "energi_kkal": 470
+    },
+    {
+      "id": 930,
+      "hari": 10,
+      "kategori_diet": "TKTP",
+      "nama_paket": "Nasi TKTP Udang Balado + Saus Kacang (Hari 10)",
+      "komponen": [
+        "Nasi Putih",
+        "Udang Masak",
+        "Gado-gado Kacang",
+        "Jeruk"
+      ],
+      "bahan": [
+        "beras",
+        "udang",
+        "kacang",
+        "jeruk"
+      ],
+      "energi_kkal": 760
+    }
+  ]
+}

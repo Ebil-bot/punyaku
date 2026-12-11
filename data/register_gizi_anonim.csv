@@ -1,0 +1,406 @@
+usia,kelompok_umur,jenis_kelamin,diagnosa_medis,kelas_diet
+57,>55,L,Obs. Febris,TKTP
+24,<35,L,Obs. Febris,TKTP
+5,<35,L,Obs. Febris,TKTP
+46,35–55,L,Gastritis,Lambung
+51,35–55,P,DM,DM
+17,<35,P,Gastritis,Lambung
+7,<35,P,Obs. Febris,TKTP
+23,<35,P,Obs. Febris,TKTP
+55,35–55,P,Obs. Febris,TKTP
+57,>55,L,Obs. Febris,TKTP
+24,<35,L,Obs. Febris,TKTP
+5,<35,L,Obs. Febris,TKTP
+50,35–55,P,Gastritis,Lambung
+50,35–55,L,Gastritis,Lambung
+68,>55,L,Vertigo,TKTP
+49,35–55,P,Obs. Febris,TKTP
+72,>55,P,Obs. Febris,TKTP
+2,<35,L,Pneumonia,TKTP
+7,<35,L,Obs. Febris,TKTP
+46,35–55,L,Gastritis,Lambung
+23,<35,P,Obs. Febris,TKTP
+57,>55,L,Obs. Febris,TKTP
+5,<35,L,Obs. Febris,TKTP
+68,>55,L,Obs. Febris,TKTP
+49,35–55,P,Obs. Febris,TKTP
+72,>55,P,Obs. Febris,TKTP
+2,<35,P,Pneumonia,TKTP
+7,<35,L,Obs. Febris,TKTP
+35,35–55,P,Gastritis,Lambung
+58,>55,L,Obs. Febris,TKTP
+47,35–55,P,Obs. Febris,TKTP
+2,<35,L,Obs. Febris,TKTP
+36,35–55,P,GEA,R. Serat
+44,35–55,L,Sesak,TKTP
+67,>55,L,Obs. Febris,TKTP
+5,<35,L,Obs. Febris,TKTP
+35,35–55,P,Gastritis,Lambung
+58,>55,L,Obs. Febris,TKTP
+36,35–55,P,GEA,R. Serat
+44,35–55,L,Sesak,TKTP
+7,<35,P,DHF,TKTP
+70,>55,L,Obs. Febris,TKTP
+8,<35,P,GEA,R. Serat
+56,>55,P,Obs. Febris,TKTP
+56,>55,P,Cephalgia,TKTP
+5,<35,L,Pneumonia,TKTP
+67,>55,L,Obs. Febris,TKTP
+57,>55,P,DM + HT,DM + R. Garam
+4,<35,L,Obs. Febris,TKTP
+20,<35,P,DF,TKTP
+3,<35,P,Obs. Febris,TKTP
+30,<35,P,Bumil + Obs. Febris,TKTP
+7,<35,P,DHF,TKTP
+70,>55,L,Obs. Febris,TKTP
+8,<35,P,GEA,R. Serat
+56,>55,P,Obs. Febris,TKTP
+5,<35,L,Pneumonia,TKTP
+57,>55,P,CVA,R. Garam
+4,<35,L,Obs. Febris,TKTP
+20,<35,P,DHF,TKTP
+3,<35,P,Obs. Febris,TKTP
+50,35–55,P,DHF,TKTP
+63,>55,P,DM + Gastritis,DM + Lambung
+9,<35,P,Obs. Febris,TKTP
+18,<35,P,Gastritis,Lambung
+17,<35,P,Gastritis,Lambung
+50,35–55,P,HT + ISPA,R. Garam
+56,>55,P,Obs. Febris,TKTP
+63,>55,P,DM + Gastritis,DM + Lambung
+18,<35,P,Gastritis,Lambung
+17,<35,P,Gastritis,Lambung
+50,35–55,P,HT + ISPA,R. Garam
+4,<35,L,Obs. Febris,TKTP
+0,<35,L,GEA,R. Serat
+4,<35,L,DHF,TKTP
+3,<35,P,Obs. Febris,TKTP
+23,<35,P,Gastritis,Lambung
+28,<35,L,Obs. Febris,TKTP
+0,<35,L,Obs. Febris,TKTP
+70,>55,P,Gastritis,Lambung
+16,<35,P,Gastritis,Lambung
+6,<35,P,DHF,TKTP
+1,<35,L,Gizi Kurang,TKTP
+35,35–55,L,Susp. Pneumonia,TKTP
+63,>55,L,DM + Gastritis,DM + Lambung
+18,<35,P,Gastritis,Lambung
+23,<35,P,Gastritis,Lambung
+16,<35,P,Gastritis,Lambung
+6,<35,P,DHF,TKTP
+1,<35,L,Gizi Kurang,TKTP
+35,35–55,L,Pneumonia,TKTP
+58,>55,P,Gastritis,Lambung
+3,<35,P,GEA,R. Serat
+3,<35,P,Obs. Febris,TKTP
+64,>55,L,DM + HT,DM + R. Garam
+63,>55,P,HT + ISPA,R. Garam
+65,>55,P,Gastritis,Lambung
+6,<35,L,Gastritis,Lambung
+1,<35,L,Obs. Febris,TKTP
+63,>55,P,DM + Gastritis,DM + Lambung
+18,<35,P,Gastritis,Lambung
+23,<35,P,Gastritis,Lambung
+16,<35,P,Gastritis,Lambung
+6,<35,P,DHF,TKTP
+1,<35,L,Gizi Kurang,TKTP
+35,35–55,L,Pneumonia,TKTP
+58,>55,P,Gastritis,Lambung
+3,<35,P,GEA,R. Serat
+63,>55,P,HT + ISPA,R. Garam
+65,>55,P,Gastritis,Lambung
+6,<35,L,Gastritis,Lambung
+1,<35,L,Obs. Febris,TKTP
+48,35–55,L,ISPA,TKTP
+27,<35,L,GEA,R. Serat
+41,35–55,P,Hepatitis B,TKTP
+18,<35,P,DHF,TKTP
+58,>55,L,Gastritis,Lambung
+3,<35,P,GEA,R. Serat
+65,>55,P,Gastritis,Lambung
+6,<35,L,Gastritis,Lambung
+41,35–55,P,Hepatitis B,TKTP
+48,35–55,L,ISPA,TKTP
+27,<35,L,GEA,R. Serat
+41,35–55,P,Gastritis,Lambung
+86,>55,P,CHF,R. Garam
+5,<35,L,Obs. Febris,TKTP
+50,35–55,L,Gastritis,Lambung
+50,35–55,L,TB-Paru,TKTP
+61,>55,P,Gastritis,Lambung
+65,>55,P,Gastritis,Lambung
+41,35–55,P,Hepatitis B,TKTP
+86,>55,P,CHF,R. Garam
+5,<35,L,Obs. Febris,TKTP
+58,>55,L,Gastritis,Lambung
+63,>55,P,DM,DM
+63,>55,P,Hemoroid?,TKTP
+52,35–55,P,Susp. Tumor Abdomen,R. Garam
+36,35–55,L,ISPA,TKTP
+2,<35,L,Obs. Febris,TKTP
+2,<35,L,Obs. Febris,TKTP
+55,35–55,P,DM,DM
+50,35–55,P,Obs. Febris,TKTP
+28,<35,P,DHF,TKTP
+57,>55,P,Gastritis,Lambung
+63,>55,P,DM,DM
+2,<35,L,Obs. Febris,TKTP
+2,<35,P,Obs. Febris,TKTP
+55,35–55,P,Obs. Febris,TKTP
+28,<35,P,DHF,TKTP
+57,>55,P,Gastritis,Lambung
+7,<35,L,Obs. Febris,TKTP
+50,35–55,P,Obs. Febris,TKTP
+26,<35,L,GEA,R. Serat
+25,<35,L,GEA,R. Serat
+59,>55,L,DHF,TKTP
+57,>55,P,ISPA,TKTP
+1,<35,P,Snake Bite,TKTP
+1,<35,L,Pneumonia,TKTP
+6,<35,P,Obs. Febris,TKTP
+62,>55,L,TB Paru,TKTP
+23,<35,P,Bumil,TKTP
+33,<35,P,Bumil,TKTP
+27,<35,P,Bumil,TKTP
+63,>55,P,DM,DM
+2,<35,P,Obs. Febris,TKTP
+28,<35,P,DHF,TKTP
+26,<35,P,GEA,R. Serat
+25,<35,L,GEA,R. Serat
+59,>55,L,DHF,TKTP
+71,>55,P,Snake Bite,TKTP
+1,<35,L,Obs. Febris,TKTP
+6,<35,P,Obs. Febris,TKTP
+62,>55,L,TB-Paru,TKTP
+23,<35,L,Gastritis,Lambung
+4,<35,L,Obs. Febris,TKTP
+34,<35,P,Gastritis,Lambung
+2,<35,L,Obs. Febris,TKTP
+3,<35,L,Obs. Febris,TKTP
+3,<35,P,Obs. Febris,TKTP
+6,<35,P,Obs. Febris,TKTP
+63,>55,P,DM,DM
+28,<35,P,DHF,TKTP
+59,>55,L,DHF,TKTP
+62,>55,L,TB-Paru,TKTP
+23,<35,P,Gastritis,Lambung
+4,<35,L,Obs. Febris,TKTP
+34,<35,P,Gastritis,Lambung
+56,>55,L,Obs. Febris,TKTP
+6,<35,P,Obs. Febris,TKTP
+3,<35,L,Obs. Febris,TKTP
+2,<35,L,Obs. Febris,TKTP
+3,<35,P,Obs. Febris,TKTP
+63,>55,P,HT,R. Garam
+47,35–55,L,Gastritis,Lambung
+16,<35,P,Gastritis,Lambung
+34,<35,P,Gastritis,Lambung
+56,>55,L,Obs. Febris,TKTP
+3,<35,L,Obs. Febris,TKTP
+2,<35,L,Obs. Febris,TKTP
+63,>55,P,Hipertensi,R. Garam
+47,35–55,L,Obs. Febris,TKTP
+16,<35,P,Gastritis,Lambung
+5,<35,L,Obs. Febris,TKTP
+86,>55,P,Sesak,TKTP
+76,>55,L,Sesak,TKTP
+47,35–55,P,DM + HT,DM + R. Garam
+68,>55,L,Hipertensi,R. Garam
+51,35–55,L,Snake Bite,TKTP
+1,<35,L,Obs. Febris,TKTP
+80,>55,L,ISPA,TKTP
+2,<35,L,Obs. Febris,TKTP
+16,<35,P,Gastritis,Lambung
+86,>55,P,Sesak,TKTP
+76,>55,L,Sesak,TKTP
+47,35–55,P,DM + HT,DM + R. Garam
+68,>55,L,Hipertensi,R. Garam
+51,35–55,L,Snake Bite,TKTP
+1,<35,L,Obs. Febris,TKTP
+21,<35,P,Obs. Febris,TKTP
+62,>55,L,Pneumonia,TKTP
+3,<35,P,Obs. Febris,TKTP
+5,<35,L,Obs. Febris,TKTP
+41,35–55,P,Obs. Febris,TKTP
+3,<35,L,Obs. Febris,TKTP
+60,>55,P,GEA,R. Serat
+2,<35,L,Obs. Febris,TKTP
+86,>55,P,Sesak,TKTP
+21,<35,P,Obs. Febris,TKTP
+62,>55,L,Pneumonia,TKTP
+3,<35,P,Obs. Febris,TKTP
+5,<35,L,Obs. Febris,TKTP
+60,>55,P,GEA,R. Serat
+80,>55,L,Asma,TKTP
+2,<35,P,Obs. Febris,TKTP
+5,<35,L,Obs. Febris,TKTP
+53,35–55,L,Sesak,TKTP
+54,35–55,L,DM,DM
+6,<35,P,Obs. Febris,TKTP
+48,35–55,P,Gastritis,Lambung
+35,35–55,P,DM + HT,DM + R. Garam
+3,<35,L,Obs. Febris,TKTP
+3,<35,P,Asma,TKTP
+60,>55,P,Obs. Febris,TKTP
+6,<35,P,GEA,R. Serat
+35,35–55,P,DHF,TKTP
+86,>55,L,DM + HT,DM + R. Garam
+1,<35,L,HT,R. Garam
+10,<35,L,Obs. Febris,TKTP
+68,>55,L,Obs. Febris,TKTP
+59,>55,P,Obs. Febris,TKTP
+66,>55,P,Obs. Febris,TKTP
+54,35–55,P,Gastritis,Lambung
+52,35–55,P,DM,DM
+52,35–55,L,Obs. Febris,TKTP
+34,<35,P,Obs. Febris,TKTP
+34,<35,P,Bumil,TKTP
+86,>55,L,HT,R. Garam
+68,>55,L,Obs. Febris,TKTP
+59,>55,P,Obs. Febris,TKTP
+66,>55,P,Gastritis,Lambung
+54,35–55,P,Obs. Febris,TKTP
+52,35–55,P,Obs. Febris,TKTP
+52,35–55,L,Obs. Febris,TKTP
+3,<35,P,Obs. Febris,TKTP
+67,>55,P,Gastritis,Lambung
+47,35–55,L,Gastritis,Lambung
+29,<35,P,Gastritis,Lambung
+61,>55,L,Pneumonia,TKTP
+63,>55,L,VAPP,TKTP
+8,<35,P,GEA,R. Serat
+19,<35,P,ISPA,TKTP
+34,<35,L,Bumil,TKTP
+44,35–55,L,Gastritis,Lambung
+73,>55,P,Obs. Febris,TKTP
+8,<35,L,Obs. Febris,TKTP
+54,35–55,P,Obs. Febris,TKTP
+35,35–55,P,Obs. Febris,TKTP
+19,<35,P,Obs. Febris,TKTP
+63,>55,L,VAPP,TKTP
+19,<35,P,Obs. Febris,TKTP
+29,<35,L,Gastritis,Lambung
+61,>55,P,Pneumonia,TKTP
+67,>55,L,Gastritis,Lambung
+3,<35,L,Obs. Febris,TKTP
+54,35–55,P,DM,DM
+66,>55,L,Gastritis,Lambung
+86,>55,L,HT,R. Garam
+23,<35,P,Bumil,TKTP
+36,35–55,L,Vertigo,TKTP
+54,35–55,P,Obs. Febris,TKTP
+19,<35,P,Obs. Febris,TKTP
+19,<35,P,Obs. Febris,TKTP
+29,<35,L,Gastritis,Lambung
+61,>55,P,Pneumonia,TKTP
+67,>55,L,Gastritis,Lambung
+8,<35,L,GEA,R. Serat
+73,>55,P,Obs. Febris,TKTP
+44,35–55,L,Gastritis,Lambung
+7,<35,L,Obs. Febris,TKTP
+4,<35,P,Obs. Febris,TKTP
+49,35–55,P,Gastritis + HT,Lambung + R. Garam
+69,>55,P,HT,R. Garam
+38,35–55,P,Obs. Febris,TKTP
+23,<35,P,Bumil,TKTP
+67,>55,L,Gastritis,Lambung
+73,>55,P,Obs. Febris,TKTP
+7,<35,L,Obs. Febris,TKTP
+4,<35,P,Obs. Febris,TKTP
+49,35–55,P,Gastritis + HT,Lambung + R. Garam
+69,>55,P,HT,R. Garam
+36,35–55,L,Vertigo,TKTP
+74,>55,P,Gastritis,Lambung
+44,35–55,P,Gastritis,Lambung
+68,>55,P,Gastritis,Lambung
+17,<35,P,Sesak,TKTP
+53,35–55,P,Obs. Febris,TKTP
+28,<35,P,Bumil,TKTP
+32,<35,P,Obs. Febris,TKTP
+49,35–55,P,Gastritis + HT,Lambung + R. Garam
+74,>55,P,Gastritis,Lambung
+44,35–55,P,Gastritis,Lambung
+68,>55,P,Gastritis,Lambung
+53,35–55,P,Obs. Febris,TKTP
+15,<35,L,Hipertensi,R. Garam
+75,>55,P,Sesak + TB-Paru,TKTP
+74,>55,P,Obs. Febris,TKTP
+44,35–55,P,DM,DM
+0,<35,L,Morbili,TKTP
+47,35–55,P,HT,R. Garam
+1,<35,P,Demam,TKTP
+30,<35,P,Bumil,TKTP
+29,<35,P,Bumil,TKTP
+25,<35,P,Sesak,TKTP
+23,<35,P,Bumil,TKTP
+44,35–55,P,Gastritis,Lambung
+74,>55,P,Obs. Febris,TKTP
+44,35–55,P,DM,DM
+0,<35,L,Morbili,TKTP
+47,35–55,P,HT,R. Garam
+1,<35,P,Demam,TKTP
+62,>55,L,HT,R. Garam
+54,35–55,P,HT,R. Garam
+17,<35,P,Obs. Febris,TKTP
+17,<35,P,Hipertiroid,TKTP
+17,<35,L,Obs. Febris,TKTP
+76,>55,L,Anemia,TKTP
+25,<35,P,Bumil,TKTP
+44,35–55,P,DM,DM
+0,<35,L,Morbili,TKTP
+47,35–55,P,HT,R. Garam
+1,<35,P,Obs. Febris,TKTP
+62,>55,L,HT,R. Garam
+54,35–55,P,HT,R. Garam
+17,<35,P,Obs. Febris,TKTP
+17,<35,P,Hipertiroid,TKTP
+17,<35,L,Obs. Febris,TKTP
+76,>55,L,Anemia,TKTP
+73,>55,L,GEA,R. Serat
+48,35–55,P,Gastritis,Lambung
+78,>55,L,Hipertensi,R. Garam
+65,>55,L,TB-Paru,TKTP
+4,<35,P,Obs. Febris,TKTP
+41,35–55,L,DM,DM
+46,35–55,P,Obs. Febris,TKTP
+77,>55,P,DM,DM
+25,<35,P,Sesak,TKTP
+16,<35,L,Obs. Febris,TKTP
+4,<35,L,ISPA,TKTP
+9,<35,L,ISPA,TKTP
+1,<35,P,Morbili,TKTP
+4,<35,P,Obs. Febris,TKTP
+46,35–55,P,Obs. Febris,TKTP
+49,35–55,P,Gastritis,Lambung
+16,<35,L,Obs. Febris,TKTP
+78,>55,L,Hipertensi,R. Garam
+54,35–55,L,Hipertensi,R. Garam
+54,35–55,L,HT,R. Garam
+78,>55,L,HT,R. Garam
+4,<35,P,Obs. Febris,TKTP
+46,35–55,P,Obs. Febris,TKTP
+9,<35,L,ISPA,TKTP
+4,<35,L,ISPA,TKTP
+21,<35,P,Obs. Febris,TKTP
+46,35–55,L,Obs. Febris,TKTP
+10,<35,P,Obs. Febris,TKTP
+51,35–55,P,Gastritis,Lambung
+1,<35,L,Obs. Febris,TKTP
+7,<35,L,GEA,R. Serat
+23,<35,P,Sesak,TKTP
+62,>55,P,HT + Gastritis,Lambung + R. Garam
+4,<35,L,Obs. Febris,TKTP
+9,<35,L,ISPA,TKTP
+46,35–55,L,Obs. Febris,TKTP
+10,<35,P,Obs. Febris,TKTP
+51,35–55,P,Gastritis,Lambung
+1,<35,L,Obs. Febris,TKTP
+7,<35,L,GEA,R. Serat
+76,>55,L,DM + Gastritis,DM + Lambung
+84,>55,L,HT,R. Garam
+0,<35,P,GEA,R. Serat
+44,35–55,P,Obs. Febris,TKTP
+16,<35,P,Obs. Febris,TKTP
+49,35–55,L,DM + Gastritis,DM + Lambung
+58,>55,P,DM + Gastritis,DM + Lambung
+23,<35,P,Sesak,TKTP

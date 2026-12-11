@@ -1,0 +1,32 @@
+<?php
+
+return [
+    'ml_service_url' => env('ML_SERVICE_URL', 'http://127.0.0.1:8001'),
+    'ml_service_token' => env('ML_SERVICE_TOKEN', 'nutricare-internal-dev-token'),
+    'ml_timeout_ms' => (int) env('ML_TIMEOUT_MS', 1000),
+    'siklus_menu_tanggal_mulai' => env('SIKLUS_MENU_TANGGAL_MULAI', '2026-10-01'),
+    'siklus_menu_path' => storage_path('app/siklus_menu.json'),
+    'akun_nonaktif_path' => storage_path('app/akun_nonaktif.json'),
+    'api_tokens_path' => storage_path('app/api_tokens.json'),
+    'evaluasi_dir' => storage_path('app/evaluasi'),
+    'diagnosa_baku' => [
+        'Obs. Febris',
+        'Gastritis',
+        'GERD',
+        'DM',
+        'HT',
+        'GEA',
+        'DM + HT',
+        'DM + Gastritis',
+        'Gastritis + HT',
+        'DHF',
+        'Bumil',
+        'Pneumonia',
+        'ISPA',
+        'CVA',
+        'Tumor',
+        'Vertigo',
+        'Sesak',
+        'Dispepsia',
+    ],
+];

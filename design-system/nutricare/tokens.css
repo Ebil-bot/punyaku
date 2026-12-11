@@ -1,0 +1,24 @@
+/* NutriCare Design System Tokens - shadcn/ui Zinc Reference */
+:root {
+  --radius: 0.625rem;
+  --color-primary: #18181B;
+  --color-on-primary: #FAFAFA;
+  --color-secondary: #F4F4F5;
+  --color-on-secondary: #18181B;
+  --color-accent: #18181B;
+  --color-on-accent: #FAFAFA;
+  --color-background: #FAFAFA;
+  --color-foreground: #09090B;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #09090B;
+  --color-muted: #F4F4F5;
+  --color-muted-foreground: #71717A;
+  --color-border: #E4E4E7;
+  --color-destructive: #DC2626;
+  --color-on-destructive: #FFFFFF;
+  --color-ring: #18181B;
+  --font-heading: 'Geist', sans-serif;
+  --font-body: 'Geist', sans-serif;
+  --font-diet: 'Geist', sans-serif;
+  --font-mono: 'Geist Mono', monospace;
+}

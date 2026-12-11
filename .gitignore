@@ -1,0 +1,40 @@
+# Sensitive raw data & environment secrets
+.env
+.env.*
+!.env.example
+docs/*.xlsx
+*.xlsx
+*.xls
+
+# Python / ML service
+.venv/
+ml-service/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+ml-service/models/*.json
+!ml-service/models/.gitkeep
+
+# Laravel (root)
+/vendor/
+/node_modules/
+/public/build/
+/public/hot
+/storage/*.key
+/storage/logs/*.log
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/database/*.sqlite
+/database/*.sqlite-journal
+/bootstrap/cache/*.php
+!/bootstrap/cache/.gitignore
+/composer.phar
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

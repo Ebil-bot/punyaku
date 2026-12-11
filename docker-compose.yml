@@ -1,0 +1,88 @@
+services:
+  nginx:
+    image: nginx:1.27-alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html:ro
+      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - app
+    networks:
+      - nutricare-net
+
+  app:
+    build:
+      context: .
+      dockerfile: docker/php/Dockerfile
+    environment:
+      APP_ENV: production
+      APP_DEBUG: "false"
+      DB_CONNECTION: mysql
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_DATABASE: nutricare
+      DB_USERNAME: nutricare
+      DB_PASSWORD: ${DB_PASSWORD:-nutricare_secret}
+      BCRYPT_ROUNDS: 12
+      SESSION_DRIVER: file
+      CACHE_STORE: file
+      QUEUE_CONNECTION: sync
+      ML_SERVICE_URL: http://ml-service:8001
+      ML_SERVICE_TOKEN: ${ML_SERVICE_TOKEN:-nutricare-internal-prod-token}
+      ML_TIMEOUT_MS: 1000
+      SIKLUS_MENU_TANGGAL_MULAI: ${SIKLUS_MENU_TANGGAL_MULAI:-2026-10-01}
+    volumes:
+      - .:/var/www/html
+    depends_on:
+      mysql:
+        condition: service_healthy
+      ml-service:
+        condition: service_healthy
+    networks:
+      - nutricare-net
+
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: nutricare
+      MYSQL_USER: nutricare
+      MYSQL_PASSWORD: ${DB_PASSWORD:-nutricare_secret}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root_secret}
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - nutricare-net
+
+  ml-service:
+    build:
+      context: .
+      dockerfile: ml-service/Dockerfile
+    expose:
+      - "8001"
+    environment:
+      ML_SERVICE_TOKEN: ${ML_SERVICE_TOKEN:-nutricare-internal-prod-token}
+      ML_DATASET_PATH: /app/data/register_gizi_anonim.csv
+      ML_MODEL_PATH: /app/ml-service/models/c45_model.json
+    volumes:
+      - ./data:/app/data:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - nutricare-net
+
+volumes:
+  mysql-data:
+
+networks:
+  nutricare-net:
+    driver: bridge

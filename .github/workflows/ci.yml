@@ -1,0 +1,46 @@
+name: NutriCare CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  ml-service:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ml-service
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install -r requirements.txt pytest httpx ruff mypy
+          ruff check .
+          mypy .
+          pytest -q
+
+  laravel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          extensions: pdo_sqlite, sqlite3, mbstring, curl, zip, gd
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          cp .env.example .env
+          sed -i 's/DB_CONNECTION=mysql/DB_CONNECTION=sqlite/' .env
+          composer install --no-interaction --prefer-dist
+          php artisan key:generate
+          touch database/database.sqlite
+          npm install
+          npm run build
+          vendor/bin/pint --test
+          vendor/bin/phpstan analyse --memory-limit=512M
+          php artisan test

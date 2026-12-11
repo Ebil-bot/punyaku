@@ -1,0 +1,369 @@
+{
+  "model_version": "c45-v1.0",
+  "trained_at": "2026-12-10T03:34:16.218900Z",
+  "seed": 42,
+  "dataset_summary": {
+    "total_rows": 405,
+    "train_rows": 182,
+    "age_filter": "18-60",
+    "features": [
+      "diagnosa_fitur",
+      "kelompok_umur",
+      "jenis_kelamin"
+    ],
+    "class_distribution": {
+      "DM": 9,
+      "DM + Lambung": 2,
+      "DM + R. Garam": 4,
+      "Lambung": 42,
+      "Lambung + R. Garam": 3,
+      "R. Garam": 11,
+      "R. Serat": 10,
+      "TKTP": 101
+    }
+  },
+  "baseline_note": "Hasil latih awal cross-validation 5-fold dan 10-fold adalah 98,3% (hasil latih awal, bukan akurasi final sistem).",
+  "exported_rules": [
+    "IF Diagnosa == 'CVA' THEN KelasDiet = R. Garam (n=1)",
+    "IF Diagnosa == 'DM' THEN KelasDiet = DM (n=9)",
+    "IF Diagnosa == 'DM + Gastritis' THEN KelasDiet = DM + Lambung (n=2)",
+    "IF Diagnosa == 'DM + HT' THEN KelasDiet = DM + R. Garam (n=4)",
+    "IF Diagnosa == 'GEA' THEN KelasDiet = R. Serat (n=10)",
+    "IF Diagnosa == 'Gastritis' THEN KelasDiet = Lambung (n=42)",
+    "IF Diagnosa == 'Gastritis + HT' THEN KelasDiet = Lambung + R. Garam (n=3)",
+    "IF Diagnosa == 'HT' THEN KelasDiet = R. Garam (n=9)",
+    "IF Diagnosa == 'Lainnya' THEN KelasDiet = TKTP (n=101)",
+    "IF Diagnosa == 'Tumor' THEN KelasDiet = R. Garam (n=1)"
+  ],
+  "cv_5_fold": {
+    "folds": 5,
+    "seed": 42,
+    "dataset": "register_gizi_anonim.csv",
+    "total_dataset_rows": 405,
+    "train_subset_rows": 182,
+    "age_filter": "18-60",
+    "model_version": "c45-v1.0",
+    "baseline_note": "Hasil latih awal cross-validation 5-fold dan 10-fold pada baseline adalah 98,3% (bukan akurasi final sistem).",
+    "fold_accuracies_percent": [
+      100.0,
+      100.0,
+      97.22,
+      100.0,
+      97.22
+    ],
+    "accuracy": 0.989,
+    "accuracy_percent": 98.9,
+    "total_samples": 182,
+    "correct_predictions": 180,
+    "labels": [
+      "TKTP",
+      "Lambung",
+      "R. Garam",
+      "R. Serat",
+      "DM",
+      "DM + R. Garam",
+      "DM + Lambung",
+      "Lambung + R. Garam"
+    ],
+    "confusion_matrix": [
+      [
+        101,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        42,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    "per_class": {
+      "TKTP": {
+        "support": 101,
+        "precision": 0.9806,
+        "recall": 1.0,
+        "f1_score": 0.9902
+      },
+      "Lambung": {
+        "support": 42,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "R. Garam": {
+        "support": 11,
+        "precision": 1.0,
+        "recall": 0.8182,
+        "f1_score": 0.9
+      },
+      "R. Serat": {
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "DM": {
+        "support": 9,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "DM + R. Garam": {
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "DM + Lambung": {
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "Lambung + R. Garam": {
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      }
+    }
+  },
+  "cv_10_fold": {
+    "folds": 10,
+    "seed": 42,
+    "dataset": "register_gizi_anonim.csv",
+    "total_dataset_rows": 405,
+    "train_subset_rows": 182,
+    "age_filter": "18-60",
+    "model_version": "c45-v1.0",
+    "baseline_note": "Hasil latih awal cross-validation 5-fold dan 10-fold pada baseline adalah 98,3% (bukan akurasi final sistem).",
+    "fold_accuracies_percent": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      94.44,
+      100.0,
+      100.0,
+      94.44
+    ],
+    "accuracy": 0.989,
+    "accuracy_percent": 98.9,
+    "total_samples": 182,
+    "correct_predictions": 180,
+    "labels": [
+      "TKTP",
+      "Lambung",
+      "R. Garam",
+      "R. Serat",
+      "DM",
+      "DM + R. Garam",
+      "DM + Lambung",
+      "Lambung + R. Garam"
+    ],
+    "confusion_matrix": [
+      [
+        101,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        42,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    "per_class": {
+      "TKTP": {
+        "support": 101,
+        "precision": 0.9806,
+        "recall": 1.0,
+        "f1_score": 0.9902
+      },
+      "Lambung": {
+        "support": 42,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "R. Garam": {
+        "support": 11,
+        "precision": 1.0,
+        "recall": 0.8182,
+        "f1_score": 0.9
+      },
+      "R. Serat": {
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "DM": {
+        "support": 9,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "DM + R. Garam": {
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "DM + Lambung": {
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "Lambung + R. Garam": {
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      }
+    }
+  }
+}

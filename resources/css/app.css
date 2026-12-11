@@ -1,0 +1,254 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+@source '../js/**/*.{js,jsx}';
+
+:root {
+    --radius: 0.625rem;
+    --color-primary: #18181B;
+    --color-primary-hover: #27272A;
+    --color-on-primary: #FAFAFA;
+    --color-secondary: #F4F4F5;
+    --color-accent: #18181B;
+    --color-accent-hover: #27272A;
+    --color-on-accent: #FAFAFA;
+    --color-background: #FAFAFA;
+    --color-foreground: #09090B;
+    --color-card: #FFFFFF;
+    --color-card-foreground: #09090B;
+    --color-muted: #F4F4F5;
+    --color-muted-foreground: #71717A;
+    --color-border: #E4E4E7;
+    --color-destructive: #DC2626;
+    --color-on-destructive: #FFFFFF;
+    --color-ring: #18181B;
+    --shadow-soft: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --font-heading: 'Geist', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Geist', ui-sans-serif, system-ui, sans-serif;
+    --font-diet: 'Geist', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+    body {
+        background-color: var(--color-background);
+        color: var(--color-foreground);
+        font-family: var(--font-body);
+        line-height: 1.6;
+    }
+
+    h1, h2, h3, h4 {
+        font-family: var(--font-heading);
+        color: var(--color-foreground);
+        letter-spacing: -0.025em;
+    }
+
+    a[href],
+    button:not(:disabled),
+    summary,
+    select:not(:disabled),
+    label[for],
+    input[type='checkbox']:not(:disabled),
+    input[type='radio']:not(:disabled),
+    [role='button']:not([aria-disabled='true']),
+    [role='tab']:not([aria-disabled='true']) {
+        cursor: pointer;
+        touch-action: manipulation;
+    }
+
+    button:disabled,
+    input:disabled,
+    select:disabled,
+    textarea:disabled {
+        cursor: not-allowed;
+        opacity: 0.55;
+    }
+
+    :is(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+        outline: 2px solid var(--color-ring);
+        outline-offset: 3px;
+    }
+}
+
+.font-heading {
+    font-family: var(--font-heading);
+}
+
+.font-diet {
+    font-family: var(--font-diet);
+    letter-spacing: -0.01em;
+}
+
+.font-mono {
+    font-family: var(--font-mono);
+}
+
+.neu-card,
+.clinical-card {
+    background-color: var(--color-card);
+    border-radius: 12px;
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-soft);
+}
+
+.neu-inset {
+    background-color: var(--color-muted);
+    border-radius: 8px;
+    border: 1px solid var(--color-border);
+    box-shadow: none;
+}
+
+.neu-input {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    border: 1px solid var(--color-border);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    color: var(--color-foreground);
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.neu-input:focus {
+    background-color: #FFFFFF;
+    border-color: #A1A1AA;
+    box-shadow: 0 0 0 3px rgba(24, 24, 27, 0.1);
+}
+
+.neu-btn {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    border: 1px solid var(--color-border);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.neu-btn:hover:not(:disabled) {
+    background-color: var(--color-muted);
+    color: var(--color-foreground);
+}
+
+.neu-btn:active:not(:disabled),
+.neu-btn[aria-pressed='true'] {
+    background-color: #E4E4E7;
+    border-color: #D4D4D8;
+}
+
+.neu-cta-accent {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border-radius: 8px;
+    border: 1px solid transparent;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    transition: background-color 150ms ease;
+}
+
+.neu-cta-accent:hover:not(:disabled) {
+    background-color: var(--color-accent-hover);
+}
+
+.neu-cta-primary {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    border-radius: 8px;
+    border: 1px solid transparent;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    transition: background-color 150ms ease;
+}
+
+.neu-cta-primary:hover:not(:disabled) {
+    background-color: var(--color-primary-hover);
+}
+
+.surface-focal {
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 4px 10px -6px rgba(0, 0, 0, 0.04);
+}
+
+.diet-ribbon {
+    transition: opacity 200ms ease, transform 200ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .diet-ribbon,
+    * {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+.ticket-cut {
+    clip-path: polygon(14px 0, 100% 0, 100% 100%, 0 100%, 0 14px);
+}
+
+.diet-pattern-dm {
+    background-color: #2F6FB5;
+}
+.diet-pattern-rgaram {
+    background-color: #D9822B;
+}
+.diet-pattern-lambung {
+    background-color: #E0B72E;
+}
+.diet-pattern-rserat {
+    background-color: #4C9A5B;
+}
+.diet-pattern-tktp {
+    background-color: #7A5BB0;
+}
+.diet-pattern-dm-rgaram {
+    background: linear-gradient(90deg, #2F6FB5 50%, #D9822B 50%);
+}
+.diet-pattern-dm-lambung {
+    background: linear-gradient(90deg, #2F6FB5 50%, #E0B72E 50%);
+}
+.diet-pattern-lambung-rgaram {
+    background: linear-gradient(90deg, #E0B72E 50%, #D9822B 50%);
+}
+
+@media print {
+    @page {
+        margin: 8mm;
+    }
+    body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    .neu-card,
+    .clinical-card,
+    .surface-focal {
+        background: #FFFFFF !important;
+        box-shadow: none !important;
+        border: 2px solid #000000 !important;
+    }
+    .no-print {
+        display: none !important;
+    }
+    .print-monochrome .diet-pattern-dm {
+        background: repeating-linear-gradient(90deg, #000 0 4px, #fff 4px 8px) !important;
+    }
+    .print-monochrome .diet-pattern-rgaram {
+        background: repeating-linear-gradient(45deg, #000 0 3px, #fff 3px 7px) !important;
+    }
+    .print-monochrome .diet-pattern-lambung {
+        background: repeating-linear-gradient(0deg, #000 0 3px, #fff 3px 7px) !important;
+    }
+    .print-monochrome .diet-pattern-rserat {
+        background: radial-gradient(#000 1.5px, #fff 1.5px) !important;
+        background-size: 6px 6px !important;
+    }
+    .print-monochrome .diet-pattern-tktp {
+        background: #000 !important;
+    }
+    .print-monochrome .diet-pattern-dm-rgaram {
+        background: linear-gradient(90deg, transparent 0% 50%, rgba(0, 0, 0, 0.25) 50% 100%),
+            repeating-linear-gradient(90deg, #000 0 4px, #fff 4px 8px) !important;
+    }
+    .print-monochrome .diet-pattern-dm-lambung {
+        background: repeating-linear-gradient(135deg, #000 0 4px, #fff 4px 9px) !important;
+    }
+    .print-monochrome .diet-pattern-lambung-rgaram {
+        background: repeating-linear-gradient(-45deg, #000 0 3px, #fff 3px 8px) !important;
+    }
+}
